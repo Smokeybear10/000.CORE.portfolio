@@ -109,6 +109,9 @@ body:has(#blog:not([hidden])) .ambient-background { opacity: .12; }
 .blog-entry h2 a { color: var(--ink); text-decoration: none; }
 .blog-entry h2 a:hover { color: var(--link); text-decoration: underline; }
 .blog-entry-summary { max-width: 55ch; margin-top: 12px; font-size: 18px; line-height: 1.6; }
+.x-feed { margin-top: 56px; }
+.x-feed-link { margin-top: 16px; font-size: 18px; }
+.x-feed-link a { color: var(--link); }
 .post-page { --post-gutter: max(24px, env(safe-area-inset-left), env(safe-area-inset-right)); }
 .post-page .site { width: min(100% - var(--post-gutter) * 2, 720px); min-height: 0; margin-top: max(24px, env(safe-area-inset-top)); margin-bottom: max(48px, env(safe-area-inset-bottom)); }
 .post-masthead { display: flex; align-items: center; justify-content: space-between; gap: 24px; font-family: var(--serif); }
