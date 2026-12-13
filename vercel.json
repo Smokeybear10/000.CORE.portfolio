@@ -50,6 +50,11 @@
       "source": "/play",
       "destination": "/play/",
       "permanent": true
+    },
+    {
+      "source": "/notes/ben-greene/:file",
+      "destination": "/notes/:file",
+      "permanent": true
     }
   ]
 }
