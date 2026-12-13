@@ -304,10 +304,17 @@
         </ol>
         <section class="x-feed" aria-labelledby="x-feed-title">
           <h2 id="x-feed-title" class="blog-group-title">On X</h2>
-          <a class="twitter-timeline" data-height="640" data-dnt="true" data-chrome="noheader nofooter noborders transparent" href="https://x.com/ThomasOu10">Latest posts by @ThomasOu10</a>
+          <blockquote class="twitter-tweet" data-dnt="true"><a href="https://x.com/ThomasOu10/status/2132227585308287371">Latest post by @ThomasOu10</a></blockquote>
           <p class="x-feed-link"><a href="https://x.com/ThomasOu10">Latest on X →</a></p>
         </section>
         <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+        <script>
+          window.addEventListener('hashchange', function () {
+            if (location.hash === '#blog' && window.twttr && window.twttr.widgets) {
+              window.twttr.widgets.load(document.getElementById('blog'));
+            }
+          });
+        </script>
       </section>
       <section id="math" hidden class="page-section math" aria-labelledby="math-title">
         <h1 id="math-title">A little knot theory</h1>
